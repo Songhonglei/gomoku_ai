@@ -1,20 +1,12 @@
 import { Navigate } from 'react-router-dom'
 import { useAuthStore } from '@/stores/authStore'
-import { useEffect } from 'react'
 
 interface ProtectedRouteProps {
   children: React.ReactNode
 }
 
 export default function ProtectedRoute({ children }: ProtectedRouteProps) {
-  const { isAuthenticated, isLoading, checkAuth, guestMode } = useAuthStore()
-
-  useEffect(() => {
-    checkAuth()
-  }, [checkAuth])
-
-  // Debug logging
-  console.log('ProtectedRoute:', { isAuthenticated, isLoading, guestMode })
+  const { isAuthenticated, isLoading, guestMode } = useAuthStore()
 
   if (isLoading) {
     return (
@@ -28,10 +20,8 @@ export default function ProtectedRoute({ children }: ProtectedRouteProps) {
   }
 
   if (!isAuthenticated && !guestMode) {
-    console.log('ProtectedRoute: Redirecting to auth - not authenticated and not guest mode')
     return <Navigate to="/auth" replace />
   }
 
-  console.log('ProtectedRoute: Allowing access')
   return <>{children}</>
 }

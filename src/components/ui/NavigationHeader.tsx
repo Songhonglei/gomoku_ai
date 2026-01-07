@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { useAuthStore } from '@/stores/authStore'
-import { Link, useLocation } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { User, Settings, Home, Gamepad2, BarChart3, PlayCircle, LogOut } from 'lucide-react'
 import TraditionalButton from './TraditionalButton'
 import { useTranslation } from 'react-i18next'
@@ -9,6 +9,7 @@ export default function NavigationHeader() {
   const { user, logout } = useAuthStore()
   const { t } = useTranslation()
   const location = useLocation()
+  const navigate = useNavigate()
 
   const navItems = [
     { path: '/', label: t('nav.home'), icon: Home },
@@ -21,6 +22,7 @@ export default function NavigationHeader() {
   const handleLogout = async () => {
     try {
       await logout()
+      navigate('/')
     } catch (error) {
       console.error('Logout failed:', error)
     }

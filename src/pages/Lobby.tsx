@@ -115,17 +115,17 @@ export default function Lobby() {
                   <h4 className="text-lg font-semibold text-amber-900">{t('lobby.ai.chooseDifficulty')}</h4>
                   <div className="grid grid-cols-3 gap-3 items-stretch mb-3">
                     <Link to="/game?mode=ai&difficulty=easy" className="block">
-                      <TraditionalButton variant="accent" tone="light" size="md" fullWidth className="h-12">
+                      <TraditionalButton variant="accent" size="md" fullWidth className="h-12">
                         {t('common.difficulty.easy')}
                       </TraditionalButton>
                     </Link>
                     <Link to="/game?mode=ai&difficulty=medium" className="block">
-                      <TraditionalButton variant="accent" tone="normal" size="md" fullWidth className="h-12">
+                      <TraditionalButton variant="accent" size="md" fullWidth className="h-12">
                         {t('common.difficulty.medium')}
                       </TraditionalButton>
                     </Link>
                     <Link to="/game?mode=ai&difficulty=hard" className="block">
-                      <TraditionalButton variant="accent" tone="dark" size="md" fullWidth className="h-12">
+                      <TraditionalButton variant="accent" size="md" fullWidth className="h-12">
                         {t('common.difficulty.hard')}
                       </TraditionalButton>
                     </Link>

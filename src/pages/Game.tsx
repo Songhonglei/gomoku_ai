@@ -29,20 +29,28 @@ export default function Game() {
   const [confirmKind, setConfirmKind] = useState<'resign' | 'draw' | null>(null)
   const [customImages, setCustomImages] = useState<string[]>([])
   const [bgUploadError, setBgUploadError] = useState('')
-  const [currentTheme, setCurrentTheme] = useState(localStorage.getItem('gomoku_theme') || 'classic')
+  const currentTheme = localStorage.getItem('gomoku_theme') || 'classic'
+
+  // Add game-page class to body
+  useEffect(() => {
+    document.body.classList.add('game-page')
+    return () => {
+      document.body.classList.remove('game-page')
+    }
+  }, [])
 
   // 初始化游戏
   useEffect(() => {
     const mode = searchParams.get('mode') as GameMode || 'pvp'
     const difficulty = searchParams.get('difficulty') as GameDifficulty || 'medium'
-    
+
     const settings: GameSettings = {
       mode,
       difficulty: mode === 'ai' ? difficulty : undefined,
       timeLimit: 600,
       allowUndo: true
     }
-    
+
     initializeGame(settings)
   }, [searchParams, initializeGame])
 
@@ -207,7 +215,7 @@ export default function Game() {
 
           setTipMessage('背景图片已设置')
           setTipOpen(true)
-        } catch (e) {
+        } catch {
           setBgUploadError('保存失败，存储空间不足')
         }
       }
@@ -215,7 +223,7 @@ export default function Game() {
         setBgUploadError('读取图片失败')
       }
       reader.readAsDataURL(file)
-    } catch (error) {
+    } catch {
       setBgUploadError('上传失败')
     } finally {
       if (bgFileInputRef.current) {

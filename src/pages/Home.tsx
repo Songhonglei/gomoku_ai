@@ -5,12 +5,8 @@ import AnimatedBackground from '@/components/AnimatedBackground'
 import HeroSection from '@/components/HeroSection'
 
 export default function Home() {
-  const { isAuthenticated, checkAuth } = useAuthStore()
+  const { isAuthenticated } = useAuthStore()
   const navigate = useNavigate()
-
-  useEffect(() => {
-    checkAuth()
-  }, [checkAuth])
 
   useEffect(() => {
     if (isAuthenticated) {

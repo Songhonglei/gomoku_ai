@@ -9,7 +9,6 @@ interface TraditionalButtonProps {
   className?: string
   disabled?: boolean
   fullWidth?: boolean
-  tone?: 'light' | 'normal' | 'dark'
 }
 
 export default function TraditionalButton({
@@ -20,7 +19,6 @@ export default function TraditionalButton({
   className,
   disabled = false,
   fullWidth = false,
-  tone = 'normal',
 }: TraditionalButtonProps) {
   const variants = {
     primary: "btn-themed btn-themed-primary",

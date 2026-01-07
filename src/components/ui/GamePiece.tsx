@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils'
 
 interface GamePieceProps {
   color: 'black' | 'white'
-  size?: 'sm' | 'md' | 'lg' | 'xl'
+  size?: 'sm' | 'md' | 'lg' | 'xl' | '3xl'
   isAnimated?: boolean
   className?: string
   onClick?: () => void
@@ -20,7 +20,8 @@ export default function GamePiece({
     sm: 'w-6 h-6',
     md: 'w-8 h-8',
     lg: 'w-12 h-12',
-    xl: 'w-16 h-16'
+    xl: 'w-16 h-16',
+    '3xl': 'w-[576px] h-[576px]'
   }
 
   // 使用基础样式，让CSS主题通过类名覆盖

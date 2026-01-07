@@ -41,9 +41,9 @@ export default function HeroSection() {
             五子棋
           </h1>
           <p className="text-2xl md:text-3xl text-amber-700 mb-2 font-medium">
-            古风对弈 · 智慧博弈
+            休闲对弈 · 智慧博弈
           </p>
-          <p className="text-lg text-amber-600">
+          <p className="text-lg text-amber-700 font-medium" style={{ textShadow: '0 2px 4px rgba(0,0,0,0.3)' }}>
             传承千年棋艺，体验东方智慧
           </p>
         </motion.div>
@@ -53,27 +53,27 @@ export default function HeroSection() {
           initial={{ opacity: 0, scale: 0 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="flex justify-center items-center space-x-8 mb-12"
+          className="flex justify-center items-center gap-16 mb-12 px-4"
         >
           <motion.div
             animate={{ rotate: [0, 10, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           >
-            <GamePiece color="black" size="lg" />
+            <GamePiece color="black" size="3xl" />
           </motion.div>
-          
+
           <motion.div
             animate={{ scale: [1, 1.1, 1] }}
             transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
           >
-            <div className="text-4xl text-amber-600 font-bold">VS</div>
+            <div className="text-4xl text-amber-900 font-bold" style={{ textShadow: '0 2px 8px rgba(0,0,0,0.4)' }}>VS</div>
           </motion.div>
-          
+
           <motion.div
             animate={{ rotate: [0, -10, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
           >
-            <GamePiece color="white" size="lg" />
+            <GamePiece color="white" size="3xl" />
           </motion.div>
         </motion.div>
 

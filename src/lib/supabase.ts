@@ -11,9 +11,9 @@ const hasSupabaseConfig = !!(supabaseUrl && supabaseAnonKey)
 export const supabase = hasSupabaseConfig
   ? createClient(supabaseUrl, supabaseAnonKey, {
       auth: {
-        autoRefreshToken: false,
-        persistSession: false,
-        detectSessionInUrl: false,
+        autoRefreshToken: true,
+        persistSession: true,
+        detectSessionInUrl: true,
       },
       global: {
         headers: {
@@ -23,9 +23,9 @@ export const supabase = hasSupabaseConfig
     })
   : createClient('https://dummy.supabase.co', 'dummy-key', {
       auth: {
-        autoRefreshToken: false,
-        persistSession: false,
-        detectSessionInUrl: false,
+        autoRefreshToken: true,
+        persistSession: true,
+        detectSessionInUrl: true,
       },
     })
 

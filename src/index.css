@@ -61,7 +61,7 @@ body {
 
 /* ==================== 统一色彩与阴影系统 ==================== */
 
-/* 统一色彩与阴影系统 - 高端古风升级 */
+/* 统一色彩与阴影系统 - 高端休闲升级 */
 :root {
   /* 琥珀/金 - 主色调 */
   --color-amber-50: #fff8e1;
@@ -805,14 +805,24 @@ body.theme-kawaii {
 
 /* 默认棋子样式（古典主题） */
 .game-piece-black {
-  background: radial-gradient(circle at 30% 30%, #2a2a2a 0%, #0a0a0a 60%, #000 100%);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.1);
-  border: 2px solid #1a1a1a;
+  background: radial-gradient(circle at 30% 30%, #1a1a1a 0%, #000000 50%, #000000 100%);
+  box-shadow:
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.95),
+    0 0 40px rgba(0, 0, 0, 0.9),
+    0 8px 20px rgba(0, 0, 0, 0.8),
+    inset 0 2px 4px rgba(255, 255, 255, 0.15);
+  border: 5px solid #000000;
 }
 .game-piece-white {
-  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f5f5f5 50%, #e8e8e8 100%);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4), inset 0 0 8px rgba(0, 0, 0, 0.18);
-  border: 2px solid #d4d4d4;
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #ffffff 50%, #f8f8f8 100%);
+  box-shadow:
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.9),
+    0 0 40px rgba(0, 0, 0, 0.8),
+    0 8px 20px rgba(0, 0, 0, 0.7),
+    inset 0 0 10px rgba(0, 0, 0, 0.2);
+  border: 5px solid #ffffff;
 }
 .game-piece-highlight-black {
   background: rgba(255, 255, 255, 0.2);
@@ -823,18 +833,24 @@ body.theme-kawaii {
 
 /* 古典主题棋子 - 传统木质质感 */
 .theme-classic .game-piece-black {
-  background: radial-gradient(circle at 30% 30%, #2a2a2a 0%, #0a0a0a 60%, #000 100%);
+  background: radial-gradient(circle at 30% 30%, #1a1a1a 0%, #000000 50%, #000000 100%);
   box-shadow:
-    0 4px 8px rgba(0, 0, 0, 0.6),
-    inset 0 2px 4px rgba(255, 255, 255, 0.1);
-  border: 2px solid #1a1a1a;
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.95),
+    0 0 40px rgba(0, 0, 0, 0.9),
+    0 8px 20px rgba(0, 0, 0, 0.8),
+    inset 0 2px 4px rgba(255, 255, 255, 0.15);
+  border: 5px solid #000000;
 }
 .theme-classic .game-piece-white {
-  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f5f5f5 50%, #e8e8e8 100%);
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #ffffff 50%, #f8f8f8 100%);
   box-shadow:
-    0 4px 8px rgba(0, 0, 0, 0.4),
-    inset 0 0 8px rgba(0, 0, 0, 0.18);
-  border: 2px solid #d4d4d4;
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.9),
+    0 0 40px rgba(0, 0, 0, 0.8),
+    0 8px 20px rgba(0, 0, 0, 0.7),
+    inset 0 0 10px rgba(0, 0, 0, 0.2);
+  border: 5px solid #ffffff;
 }
 
 /* 已移除简约主题棋子样式（与古朴主题相似） */
@@ -933,18 +949,24 @@ body.theme-kawaii {
 
 /* 随机风景棋子 - 复用古朴风格 */
 .theme-scenery .game-piece-black {
-  background: radial-gradient(circle at 30% 30%, #2a2a2a 0%, #0a0a0a 60%, #000 100%);
+  background: radial-gradient(circle at 30% 30%, #1a1a1a 0%, #000000 50%, #000000 100%);
   box-shadow:
-    0 4px 8px rgba(0, 0, 0, 0.6),
-    inset 0 2px 4px rgba(255, 255, 255, 0.1);
-  border: 2px solid #1a1a1a;
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.95),
+    0 0 40px rgba(0, 0, 0, 0.9),
+    0 8px 20px rgba(0, 0, 0, 0.8),
+    inset 0 2px 4px rgba(255, 255, 255, 0.15);
+  border: 5px solid #000000;
 }
 .theme-scenery .game-piece-white {
-  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f5f5f5 50%, #e8e8e8 100%);
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #ffffff 50%, #f8f8f8 100%);
   box-shadow:
-    0 4px 8px rgba(0, 0, 0, 0.4),
-    inset 0 0 8px rgba(0, 0, 0, 0.18);
-  border: 2px solid #d4d4d4;
+    0 0 80px rgba(0, 0, 0, 1),
+    0 0 60px rgba(0, 0, 0, 0.9),
+    0 0 40px rgba(0, 0, 0, 0.8),
+    0 8px 20px rgba(0, 0, 0, 0.7),
+    inset 0 0 10px rgba(0, 0, 0, 0.2);
+  border: 5px solid #ffffff;
 }
 .theme-scenery .game-piece-highlight-black {
   background: rgba(255, 255, 255, 0.2);
@@ -1705,4 +1727,55 @@ body.theme-kawaii {
   cursor: not-allowed;
   transform: none !important;
   box-shadow: none !important;
+}
+
+/* ==================== Prevent theme styles on auth pages ==================== */
+/* Override theme body backgrounds for all pages except game page */
+/* Auth pages should always use default amber background */
+body:not(.game-page) {
+  background: linear-gradient(135deg, #ffecb3 0%, #ffe082 50%, #ffd54f 100%) !important;
+  color: #2f2f2f !important;
+}
+
+/* Ensure theme body backgrounds don't affect auth pages */
+.theme-ocean body:not(.game-page),
+.theme-scenery body:not(.game-page),
+.theme-nature body:not(.game-page),
+.theme-cyberpunk body:not(.game-page),
+.theme-kawaii body:not(.game-page) {
+  background: linear-gradient(135deg, #ffecb3 0%, #ffe082 50%, #ffd54f 100%) !important;
+  color: #2f2f2f !important;
+}
+
+/* Prevent theme button styles from affecting auth pages */
+body:not(.game-page) .btn-themed-primary,
+.theme-ocean body:not(.game-page) .btn-themed-primary,
+.theme-scenery body:not(.game-page) .btn-themed-primary,
+.theme-nature body:not(.game-page) .btn-themed-primary,
+.theme-cyberpunk body:not(.game-page) .btn-themed-primary,
+.theme-kawaii body:not(.game-page) .btn-themed-primary {
+  background: linear-gradient(135deg, #ffc107, #ff9800) !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3) !important;
+}
+
+body:not(.game-page) .btn-themed-secondary,
+.theme-ocean body:not(.game-page) .btn-themed-secondary,
+.theme-scenery body:not(.game-page) .btn-themed-secondary,
+.theme-nature body:not(.game-page) .btn-themed-secondary,
+.theme-cyberpunk body:not(.game-page) .btn-themed-secondary,
+.theme-kawaii body:not(.game-page) .btn-themed-secondary {
+  background: linear-gradient(135deg, #fff8e1, #ffe0b2) !important;
+  color: #e65100 !important;
+  border: 2px solid #ffb300 !important;
+  box-shadow: 0 4px 12px rgba(255, 179, 0, 0.2) !important;
+}
+
+/* Fix input focus styles to use amber colors on auth pages */
+body:not(.game-page) input:focus {
+  outline: none !important;
+  border-color: #ffb300 !important;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.1) !important;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.1) !important;
 }

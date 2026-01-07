@@ -2,14 +2,11 @@ import { motion } from 'framer-motion'
 import { useState } from 'react'
 import NavigationHeader from '@/components/ui/NavigationHeader'
 import ScrollContainer from '@/components/ui/ScrollContainer'
-import TraditionalButton from '@/components/ui/TraditionalButton'
 import { Volume2, Globe, Palette, Bell } from 'lucide-react'
-import { useNavigate } from 'react-router-dom'
 import i18n from '@/lib/i18n'
 import { setSceneryThemeVariables } from '@/lib/scenery'
 
 export default function Settings() {
-  const navigate = useNavigate()
   const initial = (localStorage.getItem('gomoku_theme') as 'classic' | 'nature' | 'ocean' | 'scenery' | 'cyberpunk' | 'kawaii' | null) || 'classic'
   const [selectedTheme, setSelectedTheme] = useState<'classic' | 'nature' | 'ocean' | 'scenery' | 'cyberpunk' | 'kawaii'>(initial)
 
@@ -106,7 +103,7 @@ export default function Settings() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.3 }}
           >
-            <ScrollContainer title="主题设置" icon={<Palette className="w-5 h-5" />}>
+            <ScrollContainer title="棋盘主题" icon={<Palette className="w-5 h-5" />}>
               <div className="space-y-4">
                 <div>
                   <label className="block text-amber-900 font-medium mb-2">棋盘主题</label>
@@ -166,18 +163,6 @@ export default function Settings() {
                 </div>
               </div>
             </ScrollContainer>
-          </motion.div>
-
-          {/* 保存按钮 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.5 }}
-            className="text-center"
-          >
-            <TraditionalButton variant="primary" size="lg" onClick={() => navigate('/lobby')}>
-              保存设置
-            </TraditionalButton>
           </motion.div>
         </div>
 
